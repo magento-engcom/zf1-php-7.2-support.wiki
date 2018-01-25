@@ -2,6 +2,10 @@ This is the project for implementing support of PHP 7.2 in ZF1 for Magento 2.
 
 The goal is to have a ZF1 version which supports PHP 7.2 and has all the features needed in Magento 2.
 
+# Requirements
+
+* Both PHP 7.1 and 7.2 are supported
+
 # Implementation Approach
 
 1. Cleanup
